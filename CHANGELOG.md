@@ -9,6 +9,12 @@ happens on `develop`.
 
 ## [Unreleased]
 
+## [0.12.2] - 2026-12-05
+
+### Fixed
+
+- **An update's download reads "42% done"**, written like every other percentage, without a space before the sign.
+
 ## [0.12.1] - 2026-12-05
 
 ### Added

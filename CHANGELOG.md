@@ -9,6 +9,29 @@ happens on `develop`.
 
 ## [Unreleased]
 
+## [0.13.0] - 2026-12-08
+
+### Added
+
+- **Click the island to keep it open.** A click pins the island's open view so you can read it without holding the pointer over it. Click it again and move away, and it closes.
+
+### Changed
+
+- **Everything moves on one ease-in, ease-out curve.** Cards, the Ledge's tab, menus, switches, sections opening, charts, pages and the introduction all start gently and settle the same way, and a card gliding between rings follows the same curve. Nothing bounces past its place any more.
+
+### Fixed
+
+- **The island opens and closes as one smooth move.** Its logo used to jump sideways as it opened, then the island grew upwards more slowly than its list faded in. Now the island grows, the list comes in and the logos and readings slide to their places together, and closing plays the same move backwards.
+- **Pinning and unpinning cards is smooth.** The cards beside a newly pinned card slide over to make room, then it comes in from the strip the way every card does. Unpinning plays the same moves backwards, and a card pinned from its hover card glides into its place in the row. Before, cards jumped into place in one frame. The Control Centre's sidebar slides too when you turn a tool on or off.
+- **Moving from one ring to the next no longer makes the card jump.** The card used to snap to the next tool's height in one frame and step between rings. Now it glides and grows or shrinks smoothly with its tail as the new tool's details fade in.
+- **Cards no longer flicker sideways.** Pinning, unpinning, or a card growing could flash the cards a card's width out of place for a frame as their window resized. The window now holds still while cards are on show, and clicks pass through it everywhere except the cards.
+- **Cards are drawn at their full size.** They were shown at 97 percent once they had appeared.
+- **The Ledge's rings slide when a tool is turned on, off or reordered.** With the tab out, the other rings make room and the new one comes in, or the one turned off fades and the rest close up, and the tab grows or shrinks with them, gliding into place when only one ring is left or a second comes back. A pinned card glides to its new place beside them. Before, the whole tab faded to a new one, and the tab and the pinned cards could jump.
+
+### Security
+
+- **serde_json 1.0.157,** which fixes RUSTSEC-2026-0649 and RUSTSEC-2026-0650 in reading JSON (a reply nested deeply enough could overflow the stack).
+
 ## [0.12.2] - 2026-12-05
 
 ### Fixed

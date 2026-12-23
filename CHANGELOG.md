@@ -9,6 +9,19 @@ happens on `develop`.
 
 ## [Unreleased]
 
+## [0.14.0] - 2026-12-23
+
+### Added
+
+- **A Windows installer that looks like The Ledge.** It shows you what you are installing, on the app's own rings, card and island, ticks each step as it happens, and opens The Ledge with the introduction carrying on from there. It still installs for you only and needs no admin rights. For a silent install, use the release's `x64-update.exe` with `/S`.
+- **Pause a demo.** The introduction's moving demos have a pause button.
+
+### Fixed
+
+- On a light Windows theme with The Ledge's theme on System, the numbers and logos on the strip were dark on its dark background. They are white again.
+- The introduction's Cursor card showed Antigravity's plan and limits. Each card now shows its own.
+- A session that went from working to idle in the same instant could keep showing as working until its next change.
+
 ## [0.13.0] - 2026-12-08
 
 ### Added
